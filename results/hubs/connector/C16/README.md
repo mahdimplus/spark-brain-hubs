@@ -1,5 +1,19 @@
 # C16 — connector hub
 
-**Status:** Pending verified visualization.
+Atlas parcel ID: 89
 
-This folder is reserved for the functional-mode figures associated with manuscript hub C16.
+## Functional modes
+
+![Functional modes](C16_cortical_surfaces_probSubj.png)
+
+## Anatomical localization
+
+![Anatomical localization](C16_ROI.png)
+
+## Network composition
+
+![Network composition](C16_Radar.png)
+
+## Mode-specific sex distribution
+
+![Mode-specific sex distribution](C16_sex_distribution.png)

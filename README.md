@@ -11,7 +11,7 @@ The repository extends the four representative hub examples presented in the man
 | Connector | C1–C18 | [18 connector hubs](results/hubs/connector/) |
 | Provincial | P1–P17 | [17 provincial hubs](results/hubs/provincial/) |
 
-**Status:** Under preparation. All 35 hub folders are reserved; verified visualizations have not yet been uploaded. Hub identifiers follow the manuscript.
+**Status:** Under preparation. Functional-mode visualizations are available for all 35 hubs. Hub identifiers follow the manuscript.
 
 ## Code
 

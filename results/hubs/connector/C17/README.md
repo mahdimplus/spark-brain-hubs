@@ -1,5 +1,19 @@
 # C17 — connector hub
 
-**Status:** Pending verified visualization.
+Atlas parcel ID: 90
 
-This folder is reserved for the functional-mode figures associated with manuscript hub C17.
+## Functional modes
+
+![Functional modes](C17_cortical_surfaces_probSubj.png)
+
+## Anatomical localization
+
+![Anatomical localization](C17_ROI.png)
+
+## Network composition
+
+![Network composition](C17_Radar.png)
+
+## Mode-specific sex distribution
+
+![Mode-specific sex distribution](C17_sex_distribution.png)

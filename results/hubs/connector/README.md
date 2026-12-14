@@ -19,4 +19,4 @@
 - [C17](C17/)
 - [C18](C18/)
 
-Hub identifiers follow the manuscript. Individual folders will contain verified functional-mode visualizations.
+Hub identifiers follow the manuscript. Individual folders contain functional-mode visualizations.

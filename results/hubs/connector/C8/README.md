@@ -1,5 +1,19 @@
 # C8 — connector hub
 
-**Status:** Pending verified visualization.
+Atlas parcel ID: 38
 
-This folder is reserved for the functional-mode figures associated with manuscript hub C8.
+## Functional modes
+
+![Functional modes](C8_cortical_surfaces_probSubj.png)
+
+## Anatomical localization
+
+![Anatomical localization](C8_ROI.png)
+
+## Network composition
+
+![Network composition](C8_Radar.png)
+
+## Mode-specific sex distribution
+
+![Mode-specific sex distribution](C8_sex_distribution.png)

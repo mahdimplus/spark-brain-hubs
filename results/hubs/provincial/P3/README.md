@@ -1,5 +1,19 @@
 # P3 — provincial hub
 
-**Status:** Pending verified visualization.
+Atlas parcel ID: 9
 
-This folder is reserved for the functional-mode figures associated with manuscript hub P3.
+## Functional modes
+
+![Functional modes](P3_cortical_surfaces_probSubj.png)
+
+## Anatomical localization
+
+![Anatomical localization](P3_ROI.png)
+
+## Network composition
+
+![Network composition](P3_Radar.png)
+
+## Mode-specific sex distribution
+
+![Mode-specific sex distribution](P3_sex_distribution.png)
