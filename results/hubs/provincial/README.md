@@ -1,4 +1,4 @@
-# Provincial hubs (17)
+# provincial hubs
 
 - [P1](P1/)
 - [P2](P2/)
@@ -17,5 +17,3 @@
 - [P15](P15/)
 - [P16](P16/)
 - [P17](P17/)
-
-Atlas IDs and anatomical names must be verified against the manuscript and the hub registry.

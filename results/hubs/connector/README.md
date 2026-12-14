@@ -19,4 +19,4 @@
 - [C17](C17/)
 - [C18](C18/)
 
-Atlas IDs and anatomical names must be verified against the manuscript and the hub registry.
+Hub identifiers follow the manuscript. Individual folders will contain verified functional-mode visualizations.
