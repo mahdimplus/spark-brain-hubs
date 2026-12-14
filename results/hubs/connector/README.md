@@ -1,0 +1,22 @@
+# Connector hubs (18)
+
+- [C1](C1/)
+- [C2](C2/)
+- [C3](C3/)
+- [C4](C4/)
+- [C5](C5/)
+- [C6](C6/)
+- [C7](C7/)
+- [C8](C8/)
+- [C9](C9/)
+- [C10](C10/)
+- [C11](C11/)
+- [C12](C12/)
+- [C13](C13/)
+- [C14](C14/)
+- [C15](C15/)
+- [C16](C16/)
+- [C17](C17/)
+- [C18](C18/)
+
+Atlas IDs and anatomical names must be verified against the manuscript and the hub registry.

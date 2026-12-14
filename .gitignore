@@ -1,0 +1,22 @@
+# System and editor files
+.DS_Store
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local-only research inputs and scratch
+/data/raw/
+/data/restricted/
+/scratch/
+/tmp/
+/logs/
+*.log
+
+# Derived release-ready NIfTI maps, TSV/CSV files and figures are not ignored.
