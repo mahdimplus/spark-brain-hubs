@@ -15,6 +15,6 @@ The repository extends the four representative hub examples presented in the man
 
 ## Code
 
-The [code directory](code/) is reserved for paper-specific atlas construction, graph analysis, functional mode extraction and statistical analysis workflows. General-purpose preprocessing, SPARK implementation and visualization code are outside the scope of this companion repository.
+The [code directory](code/) is reserved for paper-specific atlas construction, graph analysis, functional mode extraction and statistical analysis workflows. 
 
 See [file naming and organization](docs/file_naming.md) for guidance. Citation and licensing information will be finalized before release.
