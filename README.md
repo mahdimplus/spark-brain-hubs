@@ -1,6 +1,6 @@
 # Multiscale Functional Architecture of Brain Hubs Revealed by Graph Theory and Sparse Dictionary Learning
 
-Companion repository for the Paper1 manuscript. This study combines graph-theoretical identification of brain hubs with SPARK (Sparsity-based Analysis of Reliable K-hubness), a sparse dictionary learning framework for characterizing overlapping functional organization.
+Companion repository for the  manuscript. This study combines graph-theoretical identification of brain hubs with SPARK (Sparsity-based Analysis of Reliable K-hubness), a sparse dictionary learning framework for characterizing overlapping functional organization.
 
 The repository extends the four representative hub examples presented in the manuscript by providing a place to explore the functional modes of all 35 graph-derived hub parcels.
 
